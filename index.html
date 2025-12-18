@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Rekhan Wahyu Kinanti</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- HEADER / JUDUL -->
+    <header class="main-header">
+        <h1>Portofolio</h1>
+        <p>Rekhan Wahyu Kinanti</p>
+    </header>
+
+    <!-- NAVIGASI -->
+    <nav>
+        <a href="#data-diri">Data Diri</a>
+        <a href="#about">Tentang Saya</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#projects">Projek</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+
+    <!-- DATA DIRI (DI BAWAH NAV) -->
+    <section id="data-diri" class="data-section">
+        <img src="foto_saya.jpeg" alt="Foto Profil" class="profile-img">
+        <h2>Rekhan Wahyu Kinanti</h2>
+
+        <ul class="data-list">
+            <li><strong>Status:</strong> Mahasiswa Informatika</li>
+            <li><strong>Tanggal Lahir:</strong> 01 November 2006</li>
+            <li><strong>Alamat:</strong> Tapanuli Selatan</li>
+            <li><strong>Hobi:</strong> Memancing</li>
+        </ul>        
+        
+        <button class="greet-btn" onclick="openGreet(this)">
+            👋 Sapa Saya
+        </button>   
+    </section>
+
+    <!-- TENTANG SAYA -->
+    <section id="about">
+        <h2>Tentang Saya</h2>
+        <p>
+            Saya adalah mahasiswa informatika yang memiliki ketertarikan pada
+            pengembangan web. Saya senang mempelajari teknologi baru dan membuat
+            website yang responsif serta mudah digunakan.
+        </p>
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section id="skills">
+        <h2>Keahlian</h2>
+        <ul class="skills-list">
+            <li>Main Bola</li>
+            <li>Main PS</li>
+            <li>Memancing</li>
+        </ul>
+    </section>
+
+    <!-- RIWAYAT PROJEK -->
+    <section id="projects">
+        <h2>Riwayat Projek</h2>
+
+        <div class="project-card">
+            <h3>Website Portofolio Pribadi</h3>
+            <p>Membangun website portofolio menggunakan HTML, CSS, dan JavaScript.</p>
+        </div>
+
+ 
+    </section>
+
+    <!-- KONTAK -->
+    <section id="contact">
+        <h2>Kontak</h2>
+        <p>📱 WhatsApp:
+            <a href="https://wa.me/6281273656165" target="_blank">
+                +62 812-7365-6165
+            </a>
+        </p>
+        <p>📧 Email:
+            <a href="mailto:rekhankinanti@email.com">
+                rekhankinanti@email.com
+            </a>
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Rekhan Wahyu Kinanti</p>
+    </footer>
+
+    <!-- MODAL SAPA -->
+    <div id="greetModal" class="modal">
+        <div class="modal-content">
+            <h3>👋 Halo!</h3>
+            <p>Tulis pesan singkat untuk saya 👇</p>
+    
+            <textarea id="userMessage" rows="4" placeholder="Tulis pesan Anda di sini..."></textarea>
+    
+            <div class="modal-actions">
+                <button class="send-btn" onclick="sendMessage()">Kirim Pesan</button>
+                <button class="close-btn" onclick="closeGreet()">Tutup</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
